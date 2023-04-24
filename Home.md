@@ -1,0 +1,2 @@
+ 
+Joshua Alana and Lydia Subuola are collaborating on a project to address the language barrier in Rwanda. They have noticed that many foreigners are struggling to communicate due to the lack of proficiency in Kinyarwanda. While Google Translate is available, its accuracy is questionable. Therefore, they are developing a platform that can translate Kinyarwanda text to English in real-time and vice versa. The initial goal is to reduce the language barrier by 20%, with hopes of improving the model's efficiency over time.
